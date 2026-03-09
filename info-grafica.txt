@@ -1,0 +1,8 @@
+Font
+1. Stack Sans Notch
+2. Crimson text
+
+Color
+Negro: #1c2120
+Blanco: #fafafa
+Gris: #ebebeb
